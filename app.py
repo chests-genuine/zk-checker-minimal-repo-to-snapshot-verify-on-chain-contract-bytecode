@@ -109,3 +109,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+print(f"🧮 Code SHA1: {hashlib.sha1(code).hexdigest()}")
