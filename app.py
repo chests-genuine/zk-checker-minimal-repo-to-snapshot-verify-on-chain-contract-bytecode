@@ -109,3 +109,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+print(f"🌐 Client version: {w3.client_version.split('/')[-1]}")
