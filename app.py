@@ -109,3 +109,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+print(f"🕒 Start time: {time.strftime('%Y-%m-%d %H:%M:%S')}")
