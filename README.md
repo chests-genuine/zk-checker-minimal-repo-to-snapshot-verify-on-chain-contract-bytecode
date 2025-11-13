@@ -1,0 +1,1 @@
+# zk-checker-minimal-repo-to-snapshot-verify-on-chain-contract-bytecode
