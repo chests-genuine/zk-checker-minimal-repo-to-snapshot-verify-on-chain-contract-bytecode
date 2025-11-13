@@ -109,3 +109,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+print("⚠️ No RPC_URL or INFURA_API_KEY found — using default (may fail).")
