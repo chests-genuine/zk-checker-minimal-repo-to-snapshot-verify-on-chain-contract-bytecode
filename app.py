@@ -109,3 +109,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+print(f"📏 verification_log.txt size: {os.path.getsize('verification_log.txt')} bytes")
