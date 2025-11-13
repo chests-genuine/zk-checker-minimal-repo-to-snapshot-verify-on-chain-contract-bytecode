@@ -109,3 +109,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+print(f"🔁 Attempt {attempt + 1} to connect RPC...")
