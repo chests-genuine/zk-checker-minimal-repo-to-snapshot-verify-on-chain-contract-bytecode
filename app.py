@@ -109,3 +109,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+print(f"💾 ≈ {len(code)/1024:.2f} KB of bytecode")
