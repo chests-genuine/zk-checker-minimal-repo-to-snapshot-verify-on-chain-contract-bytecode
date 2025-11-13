@@ -109,3 +109,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+if time.time() - start > 5: print("🐢 RPC response seems slow — consider another endpoint.")
